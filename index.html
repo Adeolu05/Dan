@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Peluola | Web3 Growth Operator</title>
+  <meta name="description" content="Portfolio of Daniel Peluola, Web3 Growth Operator. Helping Web3 projects grow beyond the hype. Strategy, content, and meaningful engagement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Spheres for Premium Web3 Depth -->
+  <div class="ambient-glow g1"></div>
+  <div class="ambient-glow g2"></div>
+  <div class="ambient-glow g3"></div>
+
+  <!-- Background Canvas for Blockchain Particles -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">&lt;</span>DP<span class="logo-accent">.web3&gt;</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#case-studies" class="nav-link">Case Studies</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="section-container hero-grid">
+      <div class="hero-content">
+        <div class="badge glow-purple">Web3 Growth Operator</div>
+        <h1 class="hero-title">Daniel Peluola</h1>
+        <div class="hero-tagline">Building communities. Scaling ecosystems. Creating lasting impact.</div>
+        <p class="hero-subtitle">
+          <strong>Helping Web3 Projects Grow Beyond the Hype</strong><br>
+          I partner with blockchain startups, memecoins, AI protocols, and emerging ecosystems to build engaged communities, strengthen brand presence, and execute growth strategies that create long-term value.<br>
+          Whether you're launching a new project or scaling an existing one, I help transform attention into active participation.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary glow-purple-btn">Work With Me</a>
+          <a href="#portfolio" class="btn btn-secondary glow-gold-hover">View Portfolio</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">2.0M+</span>
+            <span class="stat-label">BYTE Peak MCap</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">250K+</span>
+            <span class="stat-label">ZARIX Peak MCap</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">90K+</span>
+            <span class="stat-label">AGNTCBRO Peak MCap</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Telegram Buy Bot Terminal Widget -->
+      <div class="terminal-container glow-gold">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="terminal-title">growth_operator_engine.sh</div>
+          <div class="terminal-status"><span class="pulse-indicator"></span> ACTIVE</div>
+        </div>
+        <div class="terminal-channel-info">
+          <div class="channel-avatar">🏆</div>
+          <div class="channel-meta">
+            <span class="channel-name">Daniel Peluola | Operations Log</span>
+            <span class="channel-members">Coordinating $BYTE, $ZARIX, and $AGNTCBRO campaigns...</span>
+          </div>
+        </div>
+        <div class="terminal-body" id="terminal-feed">
+          <div class="terminal-log system">
+            [SYSTEM] Initializing Web3 Growth Engine...
+          </div>
+          <div class="terminal-log system">
+            [SYSTEM] Status: Connected. Monitoring active community channels...
+          </div>
+          
+          <div class="telegram-message">
+            <div class="telegram-pin">
+              <span class="pin-icon">📌</span> Pinned: Redesign complete. Proof gallery online.
+            </div>
+            <div class="bot-alert">
+              <span class="alert-title">🟢 | BYTE MOVEMENT!</span>
+              <span class="alert-author">via Community Growth Lead</span>
+              <div class="eggplants">🏆🏆🏆🏆🏆🏆🏆🏆</div>
+              <div class="alert-details">
+                <span class="alert-row">📈 <strong>Target:</strong> $BYTE Token Campaign</span>
+                <span class="alert-row">📊 <strong>Mcap Peak:</strong> $2,000,000+ reached</span>
+                <span class="alert-row">👤 <strong>Operator:</strong> Daniel Peluola</span>
+              </div>
+              <div class="dex-paid-badge" style="border-color: var(--accent-gold); color: #fffbeb; background: rgba(212, 175, 55, 0.15);">🏆 APPRECIATIONS LOGGED</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-tagline">Building trust. Creating engagement. Supporting sustainable growth.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-bio">
+          <h3>Hi, I'm Daniel Peluola.</h3>
+          <p>
+            I'm a Web3 Growth Operator dedicated to helping blockchain projects build communities that thrive.
+          </p>
+          <p>
+            My journey into Web3 started with curiosity about blockchain technology, but it quickly became a passion for helping projects connect with people. Since then, I've worked across community management, content creation, moderation, social media, ambassador programs, and growth campaigns.
+          </p>
+          <p>
+            I enjoy working with founders and teams who are building meaningful products and understand that strong communities are at the heart of every successful ecosystem.
+          </p>
+        </div>
+        <div class="about-graphic-container">
+          <div class="growth-card-visual glow-purple">
+            <div class="visual-header">Ecosystem Growth Core</div>
+            <div class="chart-container">
+              <div class="bar-chart">
+                <div class="chart-bar" style="--height: 55%"><span>Trust</span></div>
+                <div class="chart-bar" style="--height: 80%"><span>Engagement</span></div>
+                <div class="chart-bar highlighted" style="--height: 98%"><span>Sustainability</span></div>
+              </div>
+            </div>
+            <div class="visual-footer">
+              <span>Operational Efficiency</span>
+              <strong style="color: var(--accent-gold);">98.6%</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Do Section -->
+  <section id="services" class="services-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">What I Do</h2>
+        <p class="section-tagline">Complete operational support to scale your Web3 community and brand presence.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon purple">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3>Community Management</h3>
+          <p>Keeping Telegram and Discord communities active, welcoming, and well-organized through consistent moderation and member engagement.</p>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon cyan">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line><line x1="2" y1="20" x2="22" y2="20"></line></svg>
+          </div>
+          <h3>Growth Strategy</h3>
+          <p>Designing practical strategies that help Web3 projects attract, engage, and retain community members.</p>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon green">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>Content Marketing</h3>
+          <p>Creating educational posts, memes, campaign content, and social media strategies tailored to Web3 audiences.</p>
+        </div>
+        <!-- Service 4 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon gold">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </div>
+          <h3>Social Media Management</h3>
+          <p>Managing project communication across X, Telegram, Discord, and TikTok with consistency and clarity.</p>
+        </div>
+        <!-- Service 5 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon red">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          </div>
+          <h3>Ambassador & KOL Campaigns</h3>
+          <p>Supporting creator partnerships, ambassador initiatives, and community-led marketing efforts.</p>
+        </div>
+        <!-- Service 6 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon magenta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <h3>Community Operations</h3>
+          <p>Helping teams improve onboarding, announcements, feedback systems, events, and day-to-day community health.</p>
+        </div>
+        <!-- Service 7 -->
+        <div class="service-card glow-hover">
+          <div class="service-icon gold">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </div>
+          <h3>Paid Ad Campaigns</h3>
+          <p>Setting up, optimizing, and scaling paid advertising and giveaway campaigns across social channels for Web3 brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Projects Work With Me Section -->
+  <section class="why-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Why Projects Work With Me</h2>
+        <p class="section-tagline">I believe sustainable growth comes from consistency, transparency, and genuine community engagement.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-image">
+          <div class="radar-visual" style="background: radial-gradient(circle, rgba(16, 185, 129, 0.05) 0%, transparent 70%);">
+            <div class="radar-circle c1"></div>
+            <div class="radar-circle c2"></div>
+            <div class="radar-circle c3"></div>
+            <div class="radar-scanner" style="background: conic-gradient(from 0deg, rgba(16, 185, 129, 0.15) 0deg, transparent 90deg);"></div>
+            <div class="radar-node n1" style="border-color: var(--accent-purple); box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);">Consistency</div>
+            <div class="radar-node n2" style="border-color: var(--accent-gold); box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);">Transparency</div>
+            <div class="radar-node n3">Trust</div>
+          </div>
+        </div>
+        <div class="why-points">
+          <p style="font-size: 1.15rem; line-height: 1.8;">
+            Every project is different, but my goal is always the same:<br>
+            <strong>Help teams build communities that people want to stay part of.</strong>
+          </p>
+          <div class="why-point">
+            <div class="point-number" style="color: var(--accent-gold); background: rgba(212, 175, 55, 0.1);">01</div>
+            <div class="point-content">
+              <h4>Active Presence</h4>
+              <p>Web3 operations never sleep. I establish processes that maintain engagement and monitoring across time zones.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="point-number">02</div>
+            <div class="point-content">
+              <h4>Professional Execution</h4>
+              <p>From complex developer document translations to memetic marketing, I coordinate all initiatives with brand integrity and precision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">My Toolkit</h2>
+        <p class="section-tagline">Specialized skillsets configured for rapid Web3 ecosystem deployment.</p>
+      </div>
+      <div class="skills-grid">
+        <!-- Category 1 -->
+        <div class="skills-category-card">
+          <div class="category-header glow-purple">
+            <span class="category-icon">📈</span>
+            <h3>Growth</h3>
+          </div>
+          <ul class="skills-list">
+            <li>Community Growth</li>
+            <li>Community Strategy</li>
+            <li>User Engagement</li>
+            <li>Brand Positioning</li>
+            <li>Campaign Planning</li>
+          </ul>
+        </div>
+        <!-- Category 2 -->
+        <div class="skills-category-card">
+          <div class="category-header glow-gold">
+            <span class="category-icon">✍️</span>
+            <h3>Content</h3>
+          </div>
+          <ul class="skills-list">
+            <li>Educational Content</li>
+            <li>X Threads</li>
+            <li>Meme Marketing</li>
+            <li>AI-Assisted Content</li>
+            <li>Copywriting</li>
+          </ul>
+        </div>
+        <!-- Category 3 -->
+        <div class="skills-category-card">
+          <div class="category-header glow-green">
+            <span class="category-icon">⚡</span>
+            <h3>Platforms</h3>
+          </div>
+          <ul class="skills-list">
+            <li>X (Twitter)</li>
+            <li>Telegram</li>
+            <li>Discord</li>
+            <li>TikTok</li>
+            <li>Canva</li>
+            <li>Notion</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proof of Work Portfolio Gallery -->
+  <section id="portfolio" class="portfolio-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Proof of Work</h2>
+        <p class="section-tagline">Verified screenshots showing $BYTE pushing to $2M Mcap, $Zarix to $250k, $AGNTCBRO to $90k, and developer appreciations.</p>
+      </div>
+      
+      <!-- Category Filters -->
+      <div class="gallery-filters" style="display: flex; justify-content: center; gap: 15px; margin-bottom: 40px; flex-wrap: wrap;">
+        <button class="project-tab filter-btn active" data-filter="all">Show All</button>
+        <button class="project-tab filter-btn" data-filter="campaigns">Ecosystem Campaigns</button>
+        <button class="project-tab filter-btn" data-filter="invitations">Partner Invitations</button>
+        <button class="project-tab filter-btn" data-filter="appreciations">Dev Appreciations</button>
+        <button class="project-tab filter-btn" data-filter="paid-ads">Paid Ads</button>
+      </div>
+
+      <!-- Interactive Grid of 20 Images -->
+      <div class="gallery-grid">
+        <!-- Photo 1: BYTE Content Shilling -->
+        <div class="gallery-card filter-item campaigns" data-index="0" data-src="img/photo_1_2026-07-07_12-35-12.jpg" data-caption="Coordinated X campaign content and community pushing for $BYTE.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_1_2026-07-07_12-35-12.jpg" alt="$BYTE Campaign Shilling">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$BYTE Campaign Pushing</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 2: BYTE $2M Buy Bot -->
+        <div class="gallery-card filter-item campaigns" data-index="1" data-src="img/photo_2_2026-07-07_12-35-12.jpg" data-caption="Pushed $BYTE to $2 Million Market Cap — verified Telegram Buy Bot tracker.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_2_2026-07-07_12-35-12.jpg" alt="$BYTE $2M Mcap Buy Alert">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$BYTE $2M Mcap Verified</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 12: Lana AI Paid Ad Campaign -->
+        <div class="gallery-card filter-item paid-ads" data-index="2" data-src="img/photo_2026-04-10_10-42-26 (2).jpg" data-caption="Paid SOL giveaway ad campaign setup for @lana_agent Al generator.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_2026-04-10_10-42-26 (2).jpg" alt="Lana AI Paid Ad Campaign">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Paid Ads</span>
+              <h4>Lana AI Ad Campaign</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 13: Zarix Protocol X Profile -->
+        <div class="gallery-card filter-item campaigns" data-index="3" data-src="img/photo_2_2026-07-07_13-09-40.jpg" data-caption="Worked as Content Marketing Lead with $Zarix, solana community token.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_2_2026-07-07_13-09-40.jpg" alt="$Zarix Protocol Profile">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$Zarix Content Lead Setup</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 14: Zarix Giveaway Promotion -->
+        <div class="gallery-card filter-item campaigns" data-index="4" data-src="img/photo_3_2026-07-07_13-09-40.jpg" data-caption="Coordinated Twitter giveaways for Zarix Protocol driving user onboarding.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_3_2026-07-07_13-09-40.jpg" alt="$Zarix Promo Campaign">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$Zarix Giveaway Promo</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 15: Zarix Tokenomics thread -->
+        <div class="gallery-card filter-item campaigns" data-index="5" data-src="img/photo_4_2026-07-07_13-09-40.jpg" data-caption="Created educational thread on Zarix Protocol tokenomics and distribution models.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_4_2026-07-07_13-09-40.jpg" alt="$Zarix Tokenomics thread">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$Zarix Educational Thread</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 16: Agentic Bro Profile -->
+        <div class="gallery-card filter-item campaigns" data-index="6" data-src="img/photo_5_2026-07-07_13-09-40.jpg" data-caption="Social media lead on TikTok for $AGNTCBRO (scam detection utility), pushing Mcap to $90k ATH.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_5_2026-07-07_13-09-40.jpg" alt="Agentic Bro profile">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$AGNTCBRO Social Manager</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 17: Tariffwar 100 members TG -->
+        <div class="gallery-card filter-item campaigns" data-index="7" data-src="img/photo_4_2026-07-07_13-16-27.jpg" data-caption="Achieved 100 organic Telegram members in 2 days without hype for Tariffwar ($TWAR).">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_4_2026-07-07_13-16-27.jpg" alt="Tariffwar 100 Organic members">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campaigns</span>
+              <h4>$TWAR 100 Organic Members</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 3: Inflectiv AI Invite -->
+        <div class="gallery-card filter-item invitations" data-index="8" data-src="img/photo_3_2026-07-07_12-35-12.jpg" data-caption="Incoming collaboration invitation request from Inflectiv AI core team.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_3_2026-07-07_12-35-12.jpg" alt="Inflectiv AI Invitation">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>Inflectiv AI Invitation</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 4: CryptoNow DM Partnership -->
+        <div class="gallery-card filter-item invitations" data-index="9" data-src="img/photo_4_2026-07-07_12-35-13.jpg" data-caption="Direct DM partnership offer request from CryptoNow platform.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_4_2026-07-07_12-35-13.jpg" alt="CryptoNow DM Offer">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>CryptoNow Partnership offer</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 5: Kite Passport Tester -->
+        <div class="gallery-card filter-item invitations" data-index="10" data-src="img/photo_5_2026-07-07_12-35-13.jpg" data-caption="Selected as first-wave tester for Kite AI Agent engine (USDC test credit allocation).">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_5_2026-07-07_12-35-13.jpg" alt="Kite Passport Invitation">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>Kite AI Tester Selection</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 6: LinkiSwap Onboarding -->
+        <div class="gallery-card filter-item invitations" data-index="11" data-src="img/photo_6_2026-07-07_12-35-13.jpg" data-caption="Recieved official LinkiSwap Ambassador onboarding kit package.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_6_2026-07-07_12-35-13.jpg" alt="LinkiSwap Onboarding kit">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>LinkiSwap Ambassador Kit</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 7: Akita Social App Invite -->
+        <div class="gallery-card filter-item invitations" data-index="12" data-src="img/photo_7_2026-07-07_12-35-13.jpg" data-caption="TestFlight iOS app tester invitation from Akita Labs LLC.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_7_2026-07-07_12-35-13.jpg" alt="Akita Social TestFlight">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>Akita Labs TestFlight Invite</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 18: Alephium Profile Invite -->
+        <div class="gallery-card filter-item invitations" data-index="13" data-src="img/photo_1_2026-07-07_13-16-27.jpg" data-caption="Collaboration request from Alephium PoW Layer 1 network builders.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_1_2026-07-07_13-16-27.jpg" alt="Alephium profile">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>Alephium PoW L1 Connection</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 19: Hyperliquid DEX Profile -->
+        <div class="gallery-card filter-item invitations" data-index="14" data-src="img/photo_2_2026-07-07_13-16-27.jpg" data-caption="Partnership inquiry from Hyperliquid decentralized perpetual L1 exchange.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_2_2026-07-07_13-16-27.jpg" alt="Hyperliquid profile">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>Hyperliquid L1 Connection</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 20: Hypersurface EVM Profile -->
+        <div class="gallery-card filter-item invitations" data-index="15" data-src="img/photo_3_2026-07-07_13-16-27.jpg" data-caption="Engagement and onboarding request from Hypersurface EVM yield protocol.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_3_2026-07-07_13-16-27.jpg" alt="Hypersurface profile">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Invitations</span>
+              <h4>Hypersurface Yield Connection</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 8: Tariffwar Dev Appreciation -->
+        <div class="gallery-card filter-item appreciations" data-index="16" data-src="img/photo_8_2026-07-07_12-35-13.jpg" data-caption="Appreciation message from Tariffwar developer: 'Thanks again for helping the project grow.'">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_8_2026-07-07_12-35-13.jpg" alt="TWAR Dev Thanks">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Appreciations</span>
+              <h4>TWAR Developer Appreciation</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 9: Solana Campaign Payment -->
+        <div class="gallery-card filter-item appreciations" data-index="17" data-src="img/photo_9_2026-07-07_12-35-13.jpg" data-caption="Succeeded Solana transaction receipt - payment for campaign completion.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_9_2026-07-07_12-35-13.jpg" alt="Solana Tx payment receipt">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Appreciations</span>
+              <h4>SOL Payment Confirmation</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 10: SOL Thanks and solscan link -->
+        <div class="gallery-card filter-item appreciations" data-index="18" data-src="img/photo_10_2026-07-07_12-35-13.jpg" data-caption="Founder DM appreciation: 'I want to thank you personally for all your efforts.' with Tx receipt.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_10_2026-07-07_12-35-13.jpg" alt="Founder Thanks and Tx link">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Appreciations</span>
+              <h4>Founder Personal Thanks</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Photo 11: AltBets Sports Thanks -->
+        <div class="gallery-card filter-item appreciations" data-index="19" data-src="img/photo_11_2026-07-07_12-35-13.jpg" data-caption="Feedback from AltBets Sports appreciating campaign shill task completion: 'ayy thats very nice'.">
+          <div class="gallery-image-wrapper">
+            <img src="img/photo_11_2026-07-07_12-35-13.jpg" alt="AltBets Sports Thanks">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Appreciations</span>
+              <h4>AltBets Campaign Feedback</h4>
+              <span class="zoom-icon">🔍 View Proof</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Case Studies -->
+  <section id="case-studies" class="projects-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Case Studies</h2>
+        <p class="section-tagline">Methodical breakdowns of high-impact Web3 growth campaigns.</p>
+      </div>
+      
+      <!-- Tabs -->
+      <div class="project-tabs">
+        <button class="project-tab active" data-project="byte">
+          <span class="tab-accent">01.</span> $BYTE Memecoin
+        </button>
+        <button class="project-tab" data-project="zarix">
+          <span class="tab-accent">02.</span> $Zarix Solana Token
+        </button>
+        <button class="project-tab" data-project="agntcbro">
+          <span class="tab-accent">03.</span> $AGNTCBRO Scam Detector
+        </button>
+        <button class="project-tab" data-project="twar">
+          <span class="tab-accent">04.</span> Tariffwar ($TWAR)
+        </button>
+      </div>
+
+      <div class="projects-display">
+        <!-- $BYTE Case Study -->
+        <div class="project-detail active" id="project-byte">
+          <div class="project-grid">
+            <div class="project-meta-info">
+              <h3>$BYTE Memecoin Launch</h3>
+              <p class="project-role" style="color: var(--accent-gold);">Lead Growth Operator</p>
+              
+              <div class="project-block">
+                <h4>Challenge</h4>
+                <p>Establishing community trust, maintaining trading momentum post-launch, and directing a decentralized shilling force in a highly competitive market.</p>
+              </div>
+              <div class="project-block">
+                <h4>Strategy</h4>
+                <p>Deploying a structured community "raiding" system that rewarded active engagement, implementing automated Buy Bot trackers to highlight transaction peaks, and building custom meme graphics.</p>
+              </div>
+              <div class="project-block">
+                <h4>Execution</h4>
+                <p>Supervised international mod channels, structured Twitter templates, and coordinated creator endorsement campaigns.</p>
+              </div>
+              <div class="project-block">
+                <h4>Results</h4>
+                <p>Pushed token to a verified peak Market Cap of <strong>$2,000,000+</strong> with high holder retention rates.</p>
+              </div>
+            </div>
+            
+            <div class="project-results-visual">
+              <div class="results-card glow-gold">
+                <h4>Ecosystem Metrics</h4>
+                <div class="results-metrics">
+                  <div class="metric">
+                    <span class="val" style="color: var(--accent-gold);">$2.0M+</span>
+                    <span class="lbl">Peak Market Cap</span>
+                  </div>
+                  <div class="metric">
+                    <span class="val">+12.5x</span>
+                    <span class="lbl">Holder Growth</span>
+                  </div>
+                </div>
+                <div class="testimonial-bubble" style="border-left-color: var(--accent-gold);">
+                  <p>"Daniel is a force. He turned a chaotic launch group into a highly disciplined shilling engine. The numbers spoke for themselves."</p>
+                  <cite>— Founder of $BYTE</cite>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- $Zarix Case Study -->
+        <div class="project-detail" id="project-zarix">
+          <div class="project-grid">
+            <div class="project-meta-info">
+              <h3>$Zarix Solana Token</h3>
+              <p class="project-role" style="color: var(--accent-gold);">Content Marketing Lead</p>
+              
+              <div class="project-block">
+                <h4>Challenge</h4>
+                <p>Utility-governed community tokens on Solana require precise messaging to demonstrate they are built to last rather than designed for quick exits.</p>
+              </div>
+              <div class="project-block">
+                <h4>Strategy</h4>
+                <p>Authored visual tokenomics threads clarifying the 88+ year emission schedule, set up community giveaways to drive onboarding, and coordinated creator collaborations.</p>
+              </div>
+              <div class="project-block">
+                <h4>Execution</h4>
+                <p>Drafted technical layouts for the staking vaults, organized X Spaces events, and managed community-wide shill drives.</p>
+              </div>
+              <div class="project-block">
+                <h4>Results</h4>
+                <p>Drove community token growth to a verified peak Market Cap above <strong>$250,000+</strong> with organic holders.</p>
+              </div>
+            </div>
+            
+            <div class="project-results-visual">
+              <div class="results-card glow-purple">
+                <h4>Ecosystem Metrics</h4>
+                <div class="results-metrics">
+                  <div class="metric">
+                    <span class="val">>$250K</span>
+                    <span class="lbl">Peak Market Cap</span>
+                  </div>
+                  <div class="metric">
+                    <span class="val">88+ Yrs</span>
+                    <span class="lbl">Emission Program</span>
+                  </div>
+                </div>
+                <div class="testimonial-bubble">
+                  <p>"The tokenomics threads Daniel designed simplified our messaging to a degree we didn't think possible."</p>
+                  <cite>— Founder of Zarix Protocol</cite>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- $AGNTCBRO Case Study -->
+        <div class="project-detail" id="project-agntcbro">
+          <div class="project-grid">
+            <div class="project-meta-info">
+              <h3>$AGNTCBRO Scam Detector</h3>
+              <p class="project-role" style="color: var(--accent-gold);">Social Media Lead (TikTok)</p>
+              
+              <div class="project-block">
+                <h4>Challenge</h4>
+                <p>Scam detection utilities are highly technical and dry. Attracting the TikTok demographic required turning security tools into engaging visual media formats.</p>
+              </div>
+              <div class="project-block">
+                <h4>Strategy</h4>
+                <p>Engineered AI-assisted short-form TikTok videos illustrating the scam detection flywheel and showing real-time website scans.</p>
+              </div>
+              <div class="project-block">
+                <h4>Execution</h4>
+                <p>Produced weekly short-form assets, managed cross-platform TikTok channels, and scheduled community threat alerts.</p>
+              </div>
+              <div class="project-block">
+                <h4>Results</h4>
+                <p>Successfully expanded reach to push the project's ATH Market Cap to <strong>$90,000+</strong> with active social engagement.</p>
+              </div>
+            </div>
+            
+            <div class="project-results-visual">
+              <div class="results-card glow-gold">
+                <h4>Ecosystem Metrics</h4>
+                <div class="results-metrics">
+                  <div class="metric">
+                    <span class="val" style="color: var(--accent-gold);">$90K+</span>
+                    <span class="lbl">ATH Market Cap</span>
+                  </div>
+                  <div class="metric">
+                    <span class="val">TikTok</span>
+                    <span class="lbl">Target Channel</span>
+                  </div>
+                </div>
+                <div class="testimonial-bubble" style="border-left-color: var(--accent-gold);">
+                  <p>"Relentless content execution. The TikTok campaigns translated dry scan utilities into viral traffic."</p>
+                  <cite>— Core Dev, Agentic Bro</cite>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tariffwar Case Study -->
+        <div class="project-detail" id="project-twar">
+          <div class="project-grid">
+            <div class="project-meta-info">
+              <h3>Tariffwar ($TWAR)</h3>
+              <p class="project-role" style="color: var(--accent-gold);">Community Manager</p>
+              
+              <div class="project-block">
+                <h4>Challenge</h4>
+                <p>Building an active community base from absolute zero during the early foundation phase without resorting to paid bots or artificial hype.</p>
+              </div>
+              <div class="project-block">
+                <h4>Strategy</h4>
+                <p>Enforcing strict organic invites, maintaining structured chat settings, establishing clear community rules, and running active voice chat AMAs.</p>
+              </div>
+              <div class="project-block">
+                <h4>Execution</h4>
+                <p>Coordinated Telegram moderation, managed direct member support, and set up safeguard security layers.</p>
+              </div>
+              <div class="project-block">
+                <h4>Results</h4>
+                <p>Secured <strong>100 organic members in just 2 days</strong> without hype, forming a dedicated foundation community for $TWAR.</p>
+              </div>
+            </div>
+            
+            <div class="project-results-visual">
+              <div class="results-card glow-purple">
+                <h4>Ecosystem Metrics</h4>
+                <div class="results-metrics">
+                  <div class="metric">
+                    <span class="val">100+</span>
+                    <span class="lbl">Organic Members</span>
+                  </div>
+                  <div class="metric">
+                    <span class="val">2 Days</span>
+                    <span class="lbl">Setup Duration</span>
+                  </div>
+                </div>
+                <div class="testimonial-bubble">
+                  <p>"Thanks again for helping the project grow. Setting up voice channels and securing organic traction was vital for us."</p>
+                  <cite>— Developer of Tariffwar</cite>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Ecosystem Insights</h2>
+        <p class="section-tagline">Articles and growth strategies written for founders and builders.</p>
+      </div>
+      
+      <div class="blog-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;">
+        <!-- Post 1 -->
+        <div class="service-card glow-hover blog-card">
+          <div class="blog-meta" style="font-size: 0.75rem; color: var(--accent-gold); margin-bottom: 10px; font-family: var(--font-heading);">OPERATIONS • JULY 2026</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: #fff;">Building Communities That Last</h3>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Moving beyond hype and token launches. Discover structured frameworks to build core loyalty, reduce churn, and turn token holders into DAO builders.</p>
+          <a href="#contact" class="read-more-link" style="font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600; color: var(--accent-gold); display: flex; align-items: center; gap: 6px;">Request Full Article <span>→</span></a>
+        </div>
+        <!-- Post 2 -->
+        <div class="service-card glow-hover blog-card">
+          <div class="blog-meta" style="font-size: 0.75rem; color: var(--accent-purple); margin-bottom: 10px; font-family: var(--font-heading);">PHILOSOPHY • JUNE 2026</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: #fff;">Why Community Matters in Web3</h3>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Why standard Web2 marketing playbooks fail in decentralized spaces. Learn why co-ownership change marketing rules and how to align incentives.</p>
+          <a href="#contact" class="read-more-link" style="font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600; color: var(--accent-purple); display: flex; align-items: center; gap: 6px;">Request Full Article <span>→</span></a>
+        </div>
+        <!-- Post 3 -->
+        <div class="service-card glow-hover blog-card">
+          <div class="blog-meta" style="font-size: 0.75rem; color: var(--accent-gold); margin-bottom: 10px; font-family: var(--font-heading);">STRATEGY • MAY 2026</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: #fff;">Growth Lessons From Early-Stage Projects</h3>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Case notes from coordinating growth across early-stage token deployments. Pitfalls to avoid in scheduling moderator duties and bot moderation.</p>
+          <a href="#contact" class="read-more-link" style="font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600; color: var(--accent-gold); display: flex; align-items: center; gap: 6px;">Request Full Article <span>→</span></a>
+        </div>
+        <!-- Post 4 -->
+        <div class="service-card glow-hover blog-card">
+          <div class="blog-meta" style="font-size: 0.75rem; color: var(--accent-purple); margin-bottom: 10px; font-family: var(--font-heading);">MARKETING • APRIL 2026</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: #fff;">Content Strategies for Blockchain Startups</h3>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">How to structure your X thread calendars, design viral memetic templates, and leverage AI content tools without sacrificing brand value.</p>
+          <a href="#contact" class="read-more-link" style="font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600; color: var(--accent-purple); display: flex; align-items: center; gap: 6px;">Request Full Article <span>→</span></a>
+        </div>
+        <!-- Post 5 -->
+        <div class="service-card glow-hover blog-card">
+          <div class="blog-meta" style="font-size: 0.75rem; color: var(--accent-gold); margin-bottom: 10px; font-family: var(--font-heading);">FUTURE • MARCH 2026</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: #fff;">The Future of Community-Led Growth</h3>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">An analytical look into decentralized distribution protocols, automated ambassador networks, and how AI agents shape community management.</p>
+          <a href="#contact" class="read-more-link" style="font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600; color: var(--accent-gold); display: flex; align-items: center; gap: 6px;">Request Full Article <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Let's Talk Section -->
+  <section id="contact" class="contact-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title" style="background: linear-gradient(135deg, #fff 40%, var(--accent-gold) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Let's Talk</h2>
+        <p class="section-tagline">Whether you're launching your first community or looking to strengthen an existing one, I'd love to learn more about your project and explore how I can help.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-methods">
+          <h3>Contact Channels</h3>
+          <p>Ping me directly. I check and respond to messages throughout the day.</p>
+          
+          <div class="contact-list">
+            <!-- Email -->
+            <a href="mailto:peluoladaniel@gmail.com" class="contact-card glow-hover">
+              <span class="card-icon" style="border-color: var(--accent-gold); color: var(--accent-gold);">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <span>peluoladaniel@gmail.com</span>
+              </div>
+            </a>
+            <!-- Telegram -->
+            <a href="https://t.me/Winner1000x" target="_blank" class="contact-card glow-hover">
+              <span class="card-icon" style="border-color: var(--accent-purple); color: var(--accent-purple);">✈️</span>
+              <div>
+                <strong>Telegram</strong>
+                <span>t.me/Winner1000x</span>
+              </div>
+            </a>
+            <!-- X -->
+            <a href="https://x.com/PDAN_101" target="_blank" class="contact-card glow-hover">
+              <span class="card-icon" style="border-color: var(--accent-gold); color: var(--accent-gold);">🐦</span>
+              <div>
+                <strong>X (Twitter)</strong>
+                <span>x.com/PDAN_101</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        
+        <div class="contact-form-container glow-purple" style="border-color: rgba(16, 185, 129, 0.25);">
+          <form id="portfolio-contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="form-name">Name</label>
+              <input type="text" id="form-name" placeholder="eg. Vitalik" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email</label>
+              <input type="email" id="form-email" placeholder="eg. vitalik@ethereum.org" required>
+            </div>
+            <div class="form-group">
+              <label for="form-project">Project Name / Website</label>
+              <input type="text" id="form-project" placeholder="eg. Ethereum Foundation" required>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" rows="5" placeholder="Let's build a thriving ecosystem..." required></textarea>
+            </div>
+            <div style="position: relative; overflow: hidden;">
+              <button type="submit" class="btn btn-primary btn-block glow-purple-btn shine-btn" style="background: linear-gradient(135deg, var(--accent-purple) 0%, #059669 100%);">Let's Talk</button>
+            </div>
+            <div id="form-status-msg" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-accent">&lt;</span>DP<span class="logo-accent">.web3&gt;</span>
+        </a>
+        <p>Daniel Peluola — Web3 Growth Operator. Helping blockchain projects build stronger communities through strategy, content, and meaningful engagement.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Daniel Peluola. All rights reserved. Designed with Web3 Aesthetics.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal Container with Navigation Controls -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <button class="lightbox-arrow prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <div class="lightbox-content-wrapper">
+      <img class="lightbox-image" id="lightbox-image" src="" alt="Proof View">
+      <div class="lightbox-caption" id="lightbox-caption">Caption text goes here</div>
+    </div>
+    <button class="lightbox-arrow next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
